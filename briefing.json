@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 00:54",
+ "updated": "2026-12-18 04:20",
  "label": "뉴스 브리핑",
  "items": [
   {
@@ -8,13 +8,13 @@
    "s": "연합뉴스"
   },
   {
-   "t": "뉴욕증시, 기술주 강세에 상승 출발",
-   "u": "https://www.yna.co.kr/view/AKR20261218000600009",
+   "t": "오픈AI, 자금조달 난항속 개미 투심잡기…전담직 별도 채용",
+   "u": "https://www.yna.co.kr/view/AKR20261218005200091",
    "s": "연합뉴스"
   },
   {
-   "t": "[TODAY스페이스X]머스크 \"이르면 내주부터 美 어린이에 주식 기부\"",
-   "u": "http://www.edaily.co.kr/news/newspath.asp?newsid=01128326645679832",
+   "t": "[美특징주]뉴코, 4분기 실적 전망 시장 예상치 상회…주가 3%↑",
+   "u": "http://www.edaily.co.kr/news/newspath.asp?newsid=01236566645679832",
    "s": "이데일리"
   },
   {
@@ -33,13 +33,13 @@
    "s": "연합뉴스"
   },
   {
-   "t": "한샘, 애프터마켓서 10%대 급등",
-   "u": "https://www.yna.co.kr/view/AKR20261217179300008",
+   "t": "뉴욕증시, 기술주 강세에 상승 출발",
+   "u": "https://www.yna.co.kr/view/AKR20261218000600009",
    "s": "연합뉴스"
   },
   {
-   "t": "자빌, 주가 급등에 차익 실현 권고…'중립' 하향-베어드",
-   "u": "http://www.edaily.co.kr/news/newspath.asp?newsid=01121766645679832",
+   "t": "[美특징주]영화관株, ‘어벤져스·듄’ 동시 개봉 앞두고 흥행 기대…동반 강세",
+   "u": "http://www.edaily.co.kr/news/newspath.asp?newsid=01216886645679832",
    "s": "이데일리"
   },
   {
@@ -58,8 +58,13 @@
    "s": "연합뉴스"
   },
   {
-   "t": "윈덤 호텔&리조트, 동종업계 대비 저평가 주목...'아웃퍼폼' 개시-에버코어 ISI",
-   "u": "http://www.edaily.co.kr/news/newspath.asp?newsid=01111926645679832",
+   "t": "한샘, 애프터마켓서 10%대 급등",
+   "u": "https://www.yna.co.kr/view/AKR20261217179300008",
+   "s": "연합뉴스"
+  },
+  {
+   "t": "[美특징주]자동차株, 美 의회 중국산 자동차 금지 법안 통과…일제히 강세",
+   "u": "http://www.edaily.co.kr/news/newspath.asp?newsid=01207046645679832",
    "s": "이데일리"
   },
   {
@@ -78,13 +83,8 @@
    "s": "연합뉴스"
   },
   {
-   "t": "폴라리스AI파마, 75억유증…폴라리스오피스 등에 3자 배정",
-   "u": "https://www.yna.co.kr/view/AKR20261217174400008",
-   "s": "연합뉴스"
-  },
-  {
-   "t": "세일즈포스, AI 수익화 불확실성 지속…목표가 하향-모건스탠리",
-   "u": "http://www.edaily.co.kr/news/newspath.asp?newsid=01108646645679832",
+   "t": "[美특징주]에너지株, 이란 유조선 공격 확대에 국제유가 3% 급등…동반 강세",
+   "u": "http://www.edaily.co.kr/news/newspath.asp?newsid=01200486645679832",
    "s": "이데일리"
   },
   {
@@ -103,13 +103,13 @@
    "s": "연합뉴스"
   },
   {
-   "t": "中 CXMT, 통신장비업체 ZTE에 4천551억 투자…지분 3% 확보",
-   "u": "https://www.yna.co.kr/view/AKR20261217167900089",
+   "t": "폴라리스AI파마, 75억유증…폴라리스오피스 등에 3자 배정",
+   "u": "https://www.yna.co.kr/view/AKR20261217174400008",
    "s": "연합뉴스"
   },
   {
-   "t": "NXP 세미콘덕터, 반도체 탑재 가치 증가·주주환원 확대 주목...'매수'-로스/MKM",
-   "u": "http://www.edaily.co.kr/news/newspath.asp?newsid=01098806645679832",
+   "t": "[美특징주]찰스슈왑, 거래 플랫폼 복구 착수 예고…주가 2%↑",
+   "u": "http://www.edaily.co.kr/news/newspath.asp?newsid=01193926645679832",
    "s": "이데일리"
   },
   {
