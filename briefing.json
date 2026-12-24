@@ -1,120 +1,125 @@
 {
- "updated": "2026-12-24 15:27",
+ "updated": "2026-12-24 19:05",
  "label": "뉴스 브리핑",
  "items": [
   {
-   "t": "광주중수청 '1호' 구속 피의자, 대마 재배 마약사범",
-   "u": "https://www.yna.co.kr/view/AKR20261224116500054",
+   "t": "[인사] KB국민카드·KB신용정보",
+   "u": "https://www.yna.co.kr/view/AKR20261224162100002",
    "s": "연합뉴스"
   },
   {
-   "t": "지방이전 상호금융, 반대 투쟁 \"민간조합 자율성 침해\"(종합)",
-   "u": "https://www.yna.co.kr/view/AKR20261224081151002",
+   "t": "[표] 주간 코스닥 기관 순매수도 상위종목",
+   "u": "https://www.yna.co.kr/view/AKR20261224161100008",
    "s": "연합뉴스"
   },
   {
-   "t": "거래소, 연말 맞아 국군 장병에 위문금 전달",
-   "u": "http://www.edaily.co.kr/news/newspath.asp?newsid=03899926645681800",
+   "t": "석유 최고가, 이번엔 동결…내년 휘발유부터 단계적 정상화 검토",
+   "u": "http://www.edaily.co.kr/news/newspath.asp?newsid=04752726645681800",
    "s": "이데일리"
   },
   {
-   "t": "타임X AI, 부채비율 낮춰 재무구조 개선…\"알츠온 플러스 美 상업화 기대\"",
-   "u": "https://view.asiae.co.kr/article/2026122415185144682",
+   "t": "\"엔비디아는 이제 안녕\"…'빅쇼트' 주인공이 작정하고 사들이는 종목",
+   "u": "https://view.asiae.co.kr/article/2026122418305820202",
    "s": "아시아경제"
   },
   {
-   "t": "한국거래소, 제53보병사단에 장병 위문금 3000만원 전달",
-   "u": "https://www.hankyung.com/article/2026122408766",
+   "t": "CES 2027이 찍은 로봇·자율주행 [한경 프리미엄9 TODAY]",
+   "u": "https://www.hankyung.com/article/2026122413461",
    "s": "한국경제"
   },
   {
-   "t": "[게시판] 한국거래소, 제53보병사단에 위문금 전달",
-   "u": "https://www.yna.co.kr/view/AKR20261224116600008",
+   "t": "[연합뉴스 이 시각 헤드라인] - 18:00",
+   "u": "https://www.yna.co.kr/view/AKR20261224150600011",
    "s": "연합뉴스"
   },
   {
-   "t": "‘자생력 키운’ 비티젠, 올해 949억 수주…외부 물량 82% 육박",
-   "u": "http://www.edaily.co.kr/news/newspath.asp?newsid=03896646645681800",
+   "t": "[표] 주간 거래소 외국인 순매수도 상위종목",
+   "u": "https://www.yna.co.kr/view/AKR20261224161000008",
+   "s": "연합뉴스"
+  },
+  {
+   "t": "[인사]KB증권",
+   "u": "http://www.edaily.co.kr/news/newspath.asp?newsid=04733046645681800",
    "s": "이데일리"
   },
   {
-   "t": "한국투자증권, 대표 애널리스트 총출동...'2027 증시 대전망'",
-   "u": "https://view.asiae.co.kr/article/2026122414373932622",
+   "t": "[인사]LS증권",
+   "u": "https://view.asiae.co.kr/article/2026122416581125922",
    "s": "아시아경제"
   },
   {
-   "t": "거래소, 21개 증권사와 파생상품 시장조성계약",
-   "u": "https://www.hankyung.com/article/2026122408746",
+   "t": "외국인 3조 넘게 팔면 어김없이?…코스피에 무슨 일이",
+   "u": "https://www.hankyung.com/article/2026122413121",
    "s": "한국경제"
   },
   {
-   "t": "한국거래소, 차기 이사장 선임 위한 후보추천위 구성 완료",
-   "u": "https://www.yna.co.kr/view/AKR20261224113700008",
+   "t": "[인사] 농협중앙회·NH농협은행·농협경제지주 충북본부",
+   "u": "https://www.yna.co.kr/view/AKR20261224158600064",
    "s": "연합뉴스"
   },
   {
-   "t": "보유 주식을 정리할까, 대환을 알아볼까…판단 기준 살펴보기",
-   "u": "http://www.edaily.co.kr/news/newspath.asp?newsid=33908646645681800",
+   "t": "[표] 주간 거래소 기관 순매수도 상위종목",
+   "u": "https://www.yna.co.kr/view/AKR20261224160900008",
+   "s": "연합뉴스"
+  },
+  {
+   "t": "KB증권, 핵심사업 강화·성장동력 확보차 조직개편 단행",
+   "u": "http://www.edaily.co.kr/news/newspath.asp?newsid=04710086645681800",
    "s": "이데일리"
   },
   {
-   "t": "조원복 KCGI운용 대표, '사람 살리는 금융' 릴레이 캠페인 동참",
-   "u": "https://view.asiae.co.kr/article/2026122414071724946",
+   "t": "[인사]키움증권",
+   "u": "https://view.asiae.co.kr/article/2026122416422864420",
    "s": "아시아경제"
   },
   {
-   "t": "[오후시황] 기관 1.1兆 순매수로 떠받친 코스피…5300선 뚫을까",
-   "u": "https://www.hankyung.com/article/202612240733i",
+   "t": "삼성전자만 8000억 쓸어담았다…증권가 주목한 '큰손' 정체",
+   "u": "https://www.hankyung.com/article/2026122413131",
    "s": "한국경제"
   },
   {
-   "t": "갑질 논란 이해욱 DL그룹 회장, 이사회서 사과…조치 수용키로",
-   "u": "https://www.yna.co.kr/view/AKR20261224115200003",
+   "t": "[인사] KB금융지주·KB국민은행",
+   "u": "https://www.yna.co.kr/view/AKR20261224152100002",
    "s": "연합뉴스"
   },
   {
-   "t": "AI 신약 기대…바이오 장비주 시총 360조원 증가",
-   "u": "https://www.yna.co.kr/view/AKR20261224109800009",
+   "t": "[표] 주간 코스닥 외국인 순매수도 상위종목",
+   "u": "https://www.yna.co.kr/view/AKR20261224160800008",
    "s": "연합뉴스"
   },
   {
-   "t": "거래소, 증권사 21개사와 파생상품 시장조성 계약",
-   "u": "http://www.edaily.co.kr/news/newspath.asp?newsid=03762166645681800",
+   "t": "“97만 교육가족 재산권 지킨다”…교직원공제회 노사 '강제 지방이전 반대' 한목소리",
+   "u": "http://www.edaily.co.kr/news/newspath.asp?newsid=04667446645681800",
    "s": "이데일리"
   },
   {
-   "t": "거래소, 부산 제53보병사단에 위문금 전달",
-   "u": "https://view.asiae.co.kr/article/2026122414050414011",
+   "t": "석 달 새 1년치 일감…건설주, 내년엔 이익 늘 차례[주末머니]",
+   "u": "https://view.asiae.co.kr/article/2026122416404561633",
    "s": "아시아경제"
   },
   {
-   "t": "AI 시대에 웬 원숭이?…마리당 3800만원, 월가가 눈독 들인 투자처",
-   "u": "https://www.hankyung.com/article/202612240144i",
+   "t": "올해 자사주 산 상장사 임원, 10명 중 7명이 손실",
+   "u": "https://www.hankyung.com/article/2026122412981",
    "s": "한국경제"
   },
   {
-   "t": "울산 중구, 체납 징수 누락 수수료 찾아내 세입 확대",
-   "u": "https://www.yna.co.kr/view/AKR20261224107100057",
+   "t": "내년 1월 국고채 15조5천억원 발행…재정증권은 미발행",
+   "u": "https://www.yna.co.kr/view/AKR20261224153100002",
    "s": "연합뉴스"
   },
   {
-   "t": "'빅쇼트' 마이클 버리, 엔비디아 팔고 브로드컴 매수",
-   "u": "https://www.yna.co.kr/view/AKR20261224104900009",
-   "s": "연합뉴스"
-  },
-  {
-   "t": "코스피, 성탄절 앞두고 반등 힘 빠져…외국인 5000억 ‘팔자’",
-   "u": "http://www.edaily.co.kr/news/newspath.asp?newsid=03758886645681800",
+   "t": "삼천당제약, CB·BW 400억 발행…바이오시밀러 임상에 투입",
+   "u": "http://www.edaily.co.kr/news/newspath.asp?newsid=04654326645681800",
    "s": "이데일리"
   },
   {
-   "t": "넥스트레이드, 내년 거래종목 630개로 확대",
-   "u": "https://view.asiae.co.kr/article/2026122413433235629",
+   "t": "디지털엑스, RWA 섹션 출시 기념 금 토큰 지급 이벤트",
+   "u": "https://view.asiae.co.kr/article/2026122415550371462",
    "s": "아시아경제"
   },
   {
-   "t": "\"AI가 칩까지 설계\"…삼전닉스 '장기계약' 흔들리나 [빈난새의 빈틈없이 마켓]",
-   "u": "https://www.hankyung.com/article/202612240098i",
+   "t": "외국인 던지고 기관 받았다…코스피 좌우하는 수급의 힘",
+   "u": "https://www.hankyung.com/article/202612241062i",
    "s": "한국경제"
   }
  ]
