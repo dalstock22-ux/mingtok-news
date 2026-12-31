@@ -1,125 +1,115 @@
 {
- "updated": "2026-12-31 09:58",
+ "updated": "2026-12-31 15:56",
  "label": "뉴스 브리핑",
  "items": [
   {
-   "t": "[신년사] 여신금융협회장 \"스테이블코인·AI에이전트 결제 기회\"",
-   "u": "https://www.yna.co.kr/view/AKR20261231043900002",
+   "t": "외국환시세(12월31일·15:30 기준가)",
+   "u": "https://www.yna.co.kr/view/AKR20261231118900002",
    "s": "연합뉴스"
   },
   {
-   "t": "예탁원 \"1월 상장사 66곳 2억7천여만주 의무보유등록 해제\"",
-   "u": "https://www.yna.co.kr/view/AKR20261231046500008",
-   "s": "연합뉴스"
-  },
-  {
-   "t": "국내 증시 조정에 국민연금 적립금 1600조 밑으로…수익률 8.25%",
-   "u": "http://www.edaily.co.kr/news/newspath.asp?newsid=02072966645684096",
+   "t": "中디스플레이 부품주 상장 첫날 400% 폭등…공모가 5배 넘어",
+   "u": "http://www.edaily.co.kr/news/newspath.asp?newsid=03191446645684096",
    "s": "이데일리"
   },
   {
-   "t": "응답자 60% \"2027년 국내 증시, 반도체가 이끈다\"",
-   "u": "https://view.asiae.co.kr/article/2026123109222900393",
+   "t": "[신년사]전화성 AC협회장 \"초기투자, 신뢰받는 전문 산업으로 육성\"",
+   "u": "https://view.asiae.co.kr/article/2026123114072834123",
    "s": "아시아경제"
   },
   {
-   "t": "내년 1월 66개사 2억7692만주 의무보유 해제",
-   "u": "https://www.hankyung.com/article/2026123127636",
+   "t": "'삼전닉스 가즈아' 외치더니…코스피, 사상 최초 거래대금 '1경' 돌파",
+   "u": "https://www.hankyung.com/article/202612313684i",
    "s": "한국경제"
   },
   {
-   "t": "신한금융, 지주·은행 최고포용금융책임자 지정",
-   "u": "https://www.yna.co.kr/view/AKR20261231035700002",
+   "t": "[외환] 원/달러 환율 7.1원 내린 1,325.9원(15:30 기준가)",
+   "u": "https://www.yna.co.kr/view/AKR20261231118000002",
    "s": "연합뉴스"
   },
   {
-   "t": "노바텍, 임직원에 자사주 1000주 특별성과급 지급",
-   "u": "http://www.edaily.co.kr/news/newspath.asp?newsid=02069686645684096",
+   "t": "위메이드, 공정위 지주회사 전환 요건 충족 확인…지배구조 재편 공식화",
+   "u": "http://www.edaily.co.kr/news/newspath.asp?newsid=03181606645684096",
    "s": "이데일리"
   },
   {
-   "t": "예탁원, 1월 유가증권·코스닥 66개사 의무보유등록 해제",
-   "u": "https://view.asiae.co.kr/article/2026123109113245460",
+   "t": "\"강제 지방이전 철회\" 공제회·KIC 노조, 범금융권 결의대회 참여",
+   "u": "https://view.asiae.co.kr/article/2026123109144064657",
    "s": "아시아경제"
   },
   {
-   "t": "'이번 겨울 별로 안 춥더니…' 뜻밖의 '수익률 대박' 터졌다 [종목+]",
-   "u": "https://www.hankyung.com/article/2026123126266",
+   "t": "새해 주도주 찾으려면 1월 수익률 '2등 업종'에 주목하라",
+   "u": "https://www.hankyung.com/article/202612313624i",
    "s": "한국경제"
   },
   {
-   "t": "한은 \"소비자물가, 내년 1월 3% 내외 높은 오름세 지속 전망\"",
-   "u": "https://www.yna.co.kr/view/AKR20261231035000002",
+   "t": "[인사] 우리자산운용",
+   "u": "https://www.yna.co.kr/view/AKR20261231115100002",
    "s": "연합뉴스"
   },
   {
-   "t": "[게시판] 코람코, 임직원 75명 장기근속 포상",
-   "u": "https://www.yna.co.kr/view/AKR20261231028700008",
+   "t": "올해 아시아 은행 4곳서 해킹에 266억원 털려",
+   "u": "https://www.yna.co.kr/view/AKR20261231107500009",
    "s": "연합뉴스"
   },
   {
-   "t": "예탁원 \"내년 1월 상장사 66곳 의무보유등록 해제\"",
-   "u": "http://www.edaily.co.kr/news/newspath.asp?newsid=02066406645684096",
+   "t": "개인 '삼전닉스' 사고 ‘셀트리온’ 팔고…외국인과 정반대 행보",
+   "u": "http://www.edaily.co.kr/news/newspath.asp?newsid=02997926645684096",
    "s": "이데일리"
   },
   {
-   "t": "[숫자로 본 2026 코스피]외국인 순매도·사이드카·서킷브레이커…역대급 롤러코스피 만들었다",
-   "u": "https://view.asiae.co.kr/article/2026123108492340791",
+   "t": "[신년사]김학균 VC협회장 \"회수시장 활성화, 이제는 구체적인 정책으로 이어져야\"",
+   "u": "https://view.asiae.co.kr/article/2026123111454011121",
    "s": "아시아경제"
   },
   {
-   "t": "초고수들, 2026년 증시 마지막날 삼전닉스 샀다",
-   "u": "https://www.hankyung.com/article/202612312671i",
+   "t": "타임스퀘어에 뜬 'WON ETF'…우리운용, 美 기술주 투자시장 공략",
+   "u": "https://www.hankyung.com/article/2026123135256",
    "s": "한국경제"
   },
   {
-   "t": "[경제스냅] NH농협은행, 국가비상대비 정부포상 수상",
-   "u": "https://www.yna.co.kr/view/AKR20261231038400002",
+   "t": "법원, 채무자 가상자산도 들여다본다…재산조회 대상 확대 추진",
+   "u": "https://www.yna.co.kr/view/AKR20261231112800002",
    "s": "연합뉴스"
   },
   {
-   "t": "전남광주시, 통합 후 첫 을지연습 대통령 표창",
-   "u": "https://www.yna.co.kr/view/AKR20261231033600054",
-   "s": "연합뉴스"
-  },
-  {
-   "t": "삼전닉스가 띄우고 끌어내렸다…요동친 올해 코스피",
-   "u": "http://www.edaily.co.kr/news/newspath.asp?newsid=02000806645684096",
+   "t": "중앙첨단소재, GTX-B 전동차 168량 통합방송장치 공급…89억원 계약",
+   "u": "http://www.edaily.co.kr/news/newspath.asp?newsid=03001206645684096",
    "s": "이데일리"
   },
   {
-   "t": "코람코, 창립 25주년 맞아 장기근속 포상·승진 인사",
-   "u": "https://view.asiae.co.kr/article/2026123108331580856",
+   "t": "타임폴리오 'TIME 미국나스닥100·S&P500액티브 ETF', 4년 연속 비교지수 상회",
+   "u": "https://view.asiae.co.kr/article/2026123110562260684",
    "s": "아시아경제"
   },
   {
-   "t": "[오늘의 증권가 콜] 올해 마지막날 목표주가 올린 종목들은?",
-   "u": "https://www.hankyung.com/article/202612312591i",
+   "t": "1월 자금이 가를 상반기… 'AI'는 이제 선별의 시간",
+   "u": "https://www.hankyung.com/article/202612312917i",
    "s": "한국경제"
   },
   {
-   "t": "BS한양, 96MW급 고흥 BESS 상업운전 돌입…15년간 운영",
-   "u": "https://www.yna.co.kr/view/AKR20261231039100003",
+   "t": "[인사] 국세청",
+   "u": "https://www.yna.co.kr/view/AKR20261231114200002",
    "s": "연합뉴스"
   },
   {
-   "t": "MS AI 수장 \"내년에 통제불능 사고 벌어질 것\"",
-   "u": "https://www.yna.co.kr/view/AKR20261231028600009",
+   "t": "새해 은행 대출 문턱 낮아진다…신한·우리·하나 신용대출 확대(종합2보)",
+   "u": "https://www.yna.co.kr/view/AKR20261231050052002",
    "s": "연합뉴스"
   },
   {
-   "t": "[오늘장특징주]스페이스X, 램리서치, 크라우드스트라이크 外",
-   "u": "http://www.edaily.co.kr/news/newspath.asp?newsid=01823686645684096",
+   "t": "오션인더블유, 이니텍 최대주주 측 417억 대여금 또 연장…회수 불확실성",
+   "u": "http://www.edaily.co.kr/news/newspath.asp?newsid=02958566645684096",
    "s": "이데일리"
   },
   {
-   "t": "두나무, ESG 캠페인으로 온실가스 4.9t 줄였다",
-   "u": "https://view.asiae.co.kr/article/2026123108144000861",
+   "t": "삼성운용 'KODEX 머니마켓액티브 ETF', 연초 이후 개인순매수 1위",
+   "u": "https://view.asiae.co.kr/article/2026123110415208007",
    "s": "아시아경제"
   },
   {
-   "t": "그록은 훔쳤나, 안 훔쳤나…S&P, 또다시 바닥 테스트? [김현석의 월스트리트나우]",
-   "u": "https://www.hankyung.com/article/202612312437i",
+   "t": "다음 달, 고려아연·심팩 등 의무보유등록 2.7억주 해제",
+   "u": "https://www.hankyung.com/article/202612313074i",
    "s": "한국경제"
   }
  ]
